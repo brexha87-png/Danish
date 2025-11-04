@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Fitness Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fitness Studio — local fitness studio offering yoga, zumba, and personal training.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Main navigation">
+  <div class="container">
+    <a class="navbar-brand" href="Home.html">Fitness Studio </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="trainers.html">Trainers</a></li>
+        <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="bg-primary text-white py-5">
+  <div class="container">
+    <h1 class="display-6">Welcome to Fitness Studio </h1>
+    <p class="lead">Community-driven fitness classes: Yoga · Zumba · Personal Training</p>
+    <a href="register.html" class="btn btn-light btn-lg" role="button">Book a free trial</a>
+  </div>
+</header>
+
+<main class="Home-section">
+<div class="container my-5" id="maincontent" tabindex="-1">
+  <section aria-labelledby="programs-heading">
+    <h2 id="programs-heading">Our Programs</h2>
+    <div class="row gy-4">
+      <article class="col-md-4">
+        <div class="card h-100">
+          <img src="yoga.jpeg" class="card-img-top" alt="People practising yoga in a studio">
+          <div class="card-body">
+            <h3 class="card-title h5">Yoga</h3>
+            <p class="card-text">Relaxing vinyasa and beginner flows for strength and mobility.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-md-4">
+        <div class="card h-100">
+          <img src="zumba.jpeg" class="card-img-top" alt="Zumba dance class">
+          <div class="card-body">
+            <h3 class="card-title h5">Zumba</h3>
+            <p class="card-text">High-energy dance cardio for fun and fat-burning.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="col-md-4">
+        <div class="card h-100">
+          <img src="personal_training.jpeg" class="card-img-top" alt="Personal trainer guiding trainee">
+          <div class="card-body">
+            <h3 class="card-title h5">Personal Training</h3>
+            <p class="card-text">One-to-one coaching tailored to your goals and level.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+ <section class="mt-5" aria-labelledby="whyus-heading" style="color: white;">
+  <h2 id="whyus-heading">Why choose us?</h2>
+  <ul>
+    <li>Certified trainers</li>
+    <li>Small class sizes</li>
+    <li>Accessible location and flexible schedules</li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="footer mt-auto py-4 text-center text-white">
+  <div class="container">
+    <small>© 2025 Fitness Studio | All Rights Reserved</small>
+  </div>
+</footer>
+
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
